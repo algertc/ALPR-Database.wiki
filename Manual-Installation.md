@@ -21,8 +21,6 @@ Docker is the easiest and fastest way to deploy. Below is a docker-compose.yml f
 ### Docker Compose
 
 ```yaml
-name: ALPR-Database
-
 services:
   app:
     image: algertc/alpr-dashboard:latest
